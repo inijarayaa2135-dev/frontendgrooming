@@ -1,0 +1,203 @@
+/* BACKGROUND PAGE */
+
+.admin-page {
+  min-height: 100vh;
+  background: #f8f7ff;
+
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+/* CARD */
+
+.admin-table-card,
+.admin-form-card {
+  background: white;
+  border-radius: 25px;
+  padding: 30px;
+  box-shadow: 0 5px 20px rgba(0,0,0,.08);
+  margin-bottom: 25px;
+}
+
+/* TITLE */
+
+.admin-table-card h3,
+.admin-form-card h3 {
+  text-align: center;
+  color: #6d28d9;
+  margin-bottom: 25px;
+  font-size: 32px;
+}
+
+/* FORM */
+
+.admin-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.admin-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.admin-form-grid input,
+.admin-form-grid select,
+.admin-form-grid textarea {
+  padding: 14px;
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  font-size: 15px;
+}
+
+.admin-form-grid input:focus,
+.admin-form-grid select:focus,
+.admin-form-grid textarea:focus {
+  outline: none;
+  border-color: #a78bfa;
+}
+
+/* BUTTONS */
+
+.admin-button-group {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.admin-btn-save {
+  border: none;
+  background: #a78bfa;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.admin-btn-save:hover {
+  background: #8b5cf6;
+}
+
+.admin-btn-cancel {
+  border: none;
+  background: #fca5a5;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.admin-btn-cancel:hover {
+  background: #ef4444;
+}
+
+/* TABLE */
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin-table thead {
+  background: #ede9fe;
+}
+
+.admin-table th {
+  padding: 15px;
+  color: #4c1d95;
+}
+
+.admin-table td {
+  padding: 15px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+.admin-table tbody tr:hover {
+  background: #faf5ff;
+}
+
+/* ACTION BUTTON */
+
+.admin-btn-edit {
+  border: none;
+  background: #93c5fd;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 10px;
+  margin-right: 8px;
+  cursor: pointer;
+}
+
+.admin-btn-edit:hover {
+  background: #60a5fa;
+}
+
+.admin-btn-delete {
+  border: none;
+  background: #f9a8d4;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.admin-btn-delete:hover {
+  background: #ec4899;
+}
+
+.admin-btn-finish {
+  background-color: #22c55e;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.admin-btn-finish:hover {
+  background-color: #16a34a;
+}
+
+.admin-form-card {
+  height: fit-content;
+}
+
+@media (max-width: 1000px) {
+
+  .admin-page {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  
+}
+.status-badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.status-menunggu {
+  background: #fde68a;
+}
+
+.status-disetujui {
+  background: #86efac;
+}
+
+.status-pending {
+  background: #fca5a5;
+}
+
+.status-selesai {
+  background: #93c5fd;
+}
